@@ -1,83 +1,65 @@
- <div align="center">
-
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=F6E6EE&height=120&section=header&text=hi,%20i'm%20gina%20♡&fontSize=38&fontColor=745568&fontAlignY=55" width="100%" />
-
   <br/>
 
   **computer science student · aspiring software developer**
 
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&duration=3000&pause=1000&color=C18BA7&center=true&vCenter=true&width=435&lines=learning+something+new+every+day+♡;building%2C+breaking%2C+and+rebuilding;one+commit+at+a+time+୨୧" alt="Typing SVG" />
-
+  <sub>interested in software, systems, and the way technology works.</sub>
 </div>
 
 ---
 
 ### ♡ a little about me
 
-```yaml
-name: Gina
-role: Computer Science Student
-currently_learning:
-  - C# & .NET
-  - Networking
-  - Cybersecurity
-exploring:
-  - DevOps
-  - Cloud Computing
-interests:
-  - Building things from scratch
-  - Understanding how systems work
-  - Learning through hands-on projects
-```
+I'm a Computer Science student interested in software development, computer networks, and cybersecurity.
+
+I enjoy practical, hands-on work, exploring different areas of computing, and understanding how things work behind the scenes.
 
 ### ୨୧ tech corner
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C%23-E8C2D3?style=flat-square&logo=csharp&logoColor=69485C"/>
-  <img src="https://img.shields.io/badge/.NET-E8C2D3?style=flat-square&logo=dotnet&logoColor=69485C"/>
-  <img src="https://img.shields.io/badge/Python-E8C2D3?style=flat-square&logo=python&logoColor=69485C"/>
-  <img src="https://img.shields.io/badge/HTML5-E8C2D3?style=flat-square&logo=html5&logoColor=69485C"/>
-  <img src="https://img.shields.io/badge/CSS3-E8C2D3?style=flat-square&logo=css3&logoColor=69485C"/>
-  <img src="https://img.shields.io/badge/SQL_Server-E8C2D3?style=flat-square&logo=microsoftsqlserver&logoColor=69485C"/>
-  <img src="https://img.shields.io/badge/Git-E8C2D3?style=flat-square&logo=git&logoColor=69485C"/>
-</p>
+**languages**
 
-### ♡ things i've been building
+![C](https://img.shields.io/badge/C-F6E6EE?style=flat-square&logo=c&logoColor=745568)
+![C++](https://img.shields.io/badge/C++-F6E6EE?style=flat-square&logo=cplusplus&logoColor=745568)
+![C#](https://img.shields.io/badge/C%23-F6E6EE?style=flat-square&logo=csharp&logoColor=745568)
+![Java](https://img.shields.io/badge/Java-F6E6EE?style=flat-square&logo=openjdk&logoColor=745568)
+![Python](https://img.shields.io/badge/Python-F6E6EE?style=flat-square&logo=python&logoColor=745568)
+![SQL](https://img.shields.io/badge/SQL-F6E6EE?style=flat-square&logo=databricks&logoColor=745568)
+![MIPS Assembly](https://img.shields.io/badge/MIPS_Assembly-F6E6EE?style=flat-square&logoColor=745568)
+![HTML5](https://img.shields.io/badge/HTML5-F6E6EE?style=flat-square&logo=html5&logoColor=745568)
+![CSS3](https://img.shields.io/badge/CSS3-F6E6EE?style=flat-square&logo=css3&logoColor=745568)
 
-A few projects from my learning journey:
+**frameworks & databases**
 
-| Project | What it's about |
-|---|---|
-| Modern Showroom | HTML, CSS & responsive web design |
-| Facial Emotion Recognition | Machine learning & computer vision |
+![.NET](https://img.shields.io/badge/.NET-F6E6EE?style=flat-square&logo=dotnet&logoColor=745568)
+![SQL Server](https://img.shields.io/badge/SQL_Server-F6E6EE?style=flat-square&logo=microsoftsqlserver&logoColor=745568)
 
-### ୨୧ currently exploring
+**tools & technologies**
 
-- Software development with C# and .NET
-- Computer networking and network administration
-- Cybersecurity fundamentals
-- DevOps and cloud technologies
+![Git](https://img.shields.io/badge/Git-F6E6EE?style=flat-square&logo=git&logoColor=745568)
+![GitHub](https://img.shields.io/badge/GitHub-F6E6EE?style=flat-square&logo=github&logoColor=745568)
+![VS Code](https://img.shields.io/badge/VS_Code-F6E6EE?style=flat-square&logo=visualstudiocode&logoColor=745568)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-F6E6EE?style=flat-square&logo=visualstudio&logoColor=745568)
+![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-F6E6EE?style=flat-square&logo=cisco&logoColor=745568)
+![SSMS](https://img.shields.io/badge/SSMS-F6E6EE?style=flat-square&logo=microsoftsqlserver&logoColor=745568)
 
-### ♡ a little more
+**creative tools**
+
+![Canva](https://img.shields.io/badge/Canva-F6E6EE?style=flat-square&logo=canva&logoColor=745568)
+![Photoshop](https://img.shields.io/badge/Photoshop-F6E6EE?style=flat-square&logo=adobephotoshop&logoColor=745568)
+![After Effects](https://img.shields.io/badge/After_Effects-F6E6EE?style=flat-square&logo=adobeaftereffects&logoColor=745568)
+
+### ☾ find me elsewhere
+
+[![GitHub](https://img.shields.io/badge/GitHub-F6E6EE?style=for-the-badge&logo=github&logoColor=745568)](https://github.com/giiinnyy23)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F6E6EE?style=for-the-badge&logo=linkedin&logoColor=745568)](www.linkedin.com/in/gina-george-0423ar)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-F6E6EE?style=for-the-badge&logo=tryhackme&logoColor=745568)](https://tryhackme.com/p/giinny23)
+
+---
 
 <div align="center">
-
-  <img src="https://komarev.com/ghpvc/?username=giiinnyy23&label=profile%20visitors&color=E8C2D3&style=flat-square" alt="Profile visitors"/>
-
-  <br/><br/>
-
-  <sub>୨୧ learning, building & figuring it out one commit at a time ♡</sub>
-
-  <br/><br/>
-
   ☾ ⋆｡𖦹 °✩
-
   <br/>
-
   <sub>made with curiosity & a little moonlight ♡</sub>
-
-  <br/><br/>
-
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=F6E6EE&height=65&section=footer" width="100%" />
-
 </div>
+```
