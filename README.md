@@ -4,7 +4,7 @@
 
   **computer science student · aspiring software developer**
 
-  <sub>interested in software, systems, and the way technology works.</sub>
+  <sub> in the secret gardens in my mind.</sub>
 </div>
 
 ---
