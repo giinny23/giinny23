@@ -11,9 +11,7 @@
 
 ### ♡ a little about me
 
-I'm a Computer Science student interested in software development, computer networks, and cybersecurity.
-
-I enjoy practical, hands-on work, exploring different areas of computing, and understanding how things work behind the scenes.
+Computer Science student interested in cloud, computer networks, and cybersecurity.
 
 ### ୨୧ tech corner
 
@@ -62,4 +60,3 @@ I enjoy practical, hands-on work, exploring different areas of computing, and un
   <br/>
   <sub>made with curiosity & a little moonlight ♡</sub>
 </div>
-```
